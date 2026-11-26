@@ -1,3 +1,7 @@
+<img width="1024" height="1024" alt="WhatsApp Image 2026-11-03 at 10 19 01 AM" src="https://github.com/user-attachments/assets/150f6f82-ad9c-4f0c-ad57-0125d01986bc" />
+
+
+
 1. Essential Sections (Must-Haves)
 Every standard repository should include these core elements:
 
