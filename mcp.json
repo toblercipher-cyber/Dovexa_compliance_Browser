@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "nexusdesk-copilot": {
+      "command": "python",
+      "args": ["-m", "mcp_server.server"],
+      "env": {
+        "SUPABASE_URL": "your_supabase_url_here",
+        "SUPABASE_KEY": "your_supabase_key_here"
+      }
+    }
+  }
+}

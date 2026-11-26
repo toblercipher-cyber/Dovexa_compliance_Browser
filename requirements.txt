@@ -1,0 +1,38 @@
+# Core Framework & Server
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-dotenv>=1.0.1
+
+# Database & Vector Store
+supabase>=2.4.0
+pgvector>=0.2.5
+
+# AI Frameworks & Orchestration
+langchain>=0.1.15
+langchain-core>=0.1.40
+langchain-community>=0.0.32
+langgraph>=0.0.30
+
+# LLM Integrations
+langchain-groq>=0.1.2
+langchain-google-genai>=1.0.1
+
+# Text Splitting & RAG Utilities
+langchain-text-splitters>=0.0.1
+
+# PDF Processing
+pypdf>=4.1.0
+pdfplumber>=0.11.0
+
+# HTTP & Webhooks
+httpx>=0.27.0
+requests>=2.31.0
+
+# Retry & Resilience
+tenacity>=8.2.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-mock>=3.11.0

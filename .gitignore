@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------- secrets --
+# .env holds the Supabase service-role key, Groq and Google API keys and the
+# Postgres connection string. It must never be committed.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secret.txt
+secrets.json
+
+# ------------------------------------------------------------ environments --
+.venv/
+venv/
+env/
+ENV/
+
+# ----------------------------------------------------------------- python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# ------------------------------------------------------------------- node ---
+node_modules/
+.next/
+out/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ------------------------------------------------------------------ local ---
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
